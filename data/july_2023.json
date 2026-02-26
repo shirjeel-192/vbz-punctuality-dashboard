@@ -1,0 +1,790 @@
+{
+  "meta": {
+    "source": "https://data.stadt-zuerich.ch/dataset/vbz_fahrzeiten_ogd_2023/download/Fahrzeiten_SOLL_IST_20230709_20230715.csv",
+    "processedAt": "2025-12-18T11:45:29.762Z",
+    "totalRecords": 1452657,
+    "matchedRecords": 1208230
+  },
+  "stadtkreise": [
+    {
+      "name": "Kreis 1",
+      "totalTrips": 134532,
+      "avgDelay": 30,
+      "onTimePercent": 72.3,
+      "distribution": {
+        "early": 6611,
+        "onTime": 97317,
+        "late1to3": 23244,
+        "late3to5": 4490,
+        "lateOver5": 2870
+      },
+      "topLines": [
+        {
+          "line": "11",
+          "trips": 14135,
+          "avgDelay": 26
+        },
+        {
+          "line": "4",
+          "trips": 10755,
+          "avgDelay": 35
+        },
+        {
+          "line": "9",
+          "trips": 10749,
+          "avgDelay": 14
+        },
+        {
+          "line": "2",
+          "trips": 10455,
+          "avgDelay": 31
+        },
+        {
+          "line": "8",
+          "trips": 10409,
+          "avgDelay": 31
+        },
+        {
+          "line": "6",
+          "trips": 10132,
+          "avgDelay": -1
+        },
+        {
+          "line": "3",
+          "trips": 8948,
+          "avgDelay": 13
+        },
+        {
+          "line": "31",
+          "trips": 8524,
+          "avgDelay": 130
+        },
+        {
+          "line": "15",
+          "trips": 7910,
+          "avgDelay": 24
+        },
+        {
+          "line": "13",
+          "trips": 7649,
+          "avgDelay": 16
+        }
+      ]
+    },
+    {
+      "name": "Kreis 10",
+      "totalTrips": 106371,
+      "avgDelay": 47,
+      "onTimePercent": 65.7,
+      "distribution": {
+        "early": 2228,
+        "onTime": 69849,
+        "late1to3": 28025,
+        "late3to5": 4459,
+        "lateOver5": 1810
+      },
+      "topLines": [
+        {
+          "line": "46",
+          "trips": 26619,
+          "avgDelay": 59
+        },
+        {
+          "line": "80",
+          "trips": 19331,
+          "avgDelay": 43
+        },
+        {
+          "line": "13",
+          "trips": 17993,
+          "avgDelay": 17
+        },
+        {
+          "line": "69",
+          "trips": 12477,
+          "avgDelay": 32
+        },
+        {
+          "line": "304",
+          "trips": 6730,
+          "avgDelay": 50
+        },
+        {
+          "line": "33",
+          "trips": 6595,
+          "avgDelay": 99
+        },
+        {
+          "line": "89",
+          "trips": 5402,
+          "avgDelay": 46
+        },
+        {
+          "line": "38",
+          "trips": 4211,
+          "avgDelay": 35
+        },
+        {
+          "line": "72",
+          "trips": 1916,
+          "avgDelay": 49
+        },
+        {
+          "line": "32",
+          "trips": 1897,
+          "avgDelay": 110
+        }
+      ]
+    },
+    {
+      "name": "Kreis 11",
+      "totalTrips": 144166,
+      "avgDelay": 47,
+      "onTimePercent": 68.7,
+      "distribution": {
+        "early": 2030,
+        "onTime": 99072,
+        "late1to3": 33695,
+        "late3to5": 6552,
+        "lateOver5": 2817
+      },
+      "topLines": [
+        {
+          "line": "75",
+          "trips": 31358,
+          "avgDelay": 35
+        },
+        {
+          "line": "62",
+          "trips": 15443,
+          "avgDelay": 54
+        },
+        {
+          "line": "80",
+          "trips": 14400,
+          "avgDelay": 49
+        },
+        {
+          "line": "61",
+          "trips": 13827,
+          "avgDelay": 60
+        },
+        {
+          "line": "14",
+          "trips": 12230,
+          "avgDelay": 29
+        },
+        {
+          "line": "11",
+          "trips": 11480,
+          "avgDelay": 49
+        },
+        {
+          "line": "40",
+          "trips": 10558,
+          "avgDelay": 49
+        },
+        {
+          "line": "32",
+          "trips": 10245,
+          "avgDelay": 107
+        },
+        {
+          "line": "10",
+          "trips": 9741,
+          "avgDelay": 26
+        },
+        {
+          "line": "64",
+          "trips": 4857,
+          "avgDelay": 41
+        }
+      ]
+    },
+    {
+      "name": "Kreis 12",
+      "totalTrips": 54499,
+      "avgDelay": 45,
+      "onTimePercent": 69.7,
+      "distribution": {
+        "early": 585,
+        "onTime": 37978,
+        "late1to3": 12411,
+        "late3to5": 2679,
+        "lateOver5": 846
+      },
+      "topLines": [
+        {
+          "line": "7",
+          "trips": 14566,
+          "avgDelay": 45
+        },
+        {
+          "line": "9",
+          "trips": 12096,
+          "avgDelay": 36
+        },
+        {
+          "line": "75",
+          "trips": 6642,
+          "avgDelay": 54
+        },
+        {
+          "line": "94",
+          "trips": 5111,
+          "avgDelay": 29
+        },
+        {
+          "line": "62",
+          "trips": 4684,
+          "avgDelay": 59
+        },
+        {
+          "line": "61",
+          "trips": 4495,
+          "avgDelay": 63
+        },
+        {
+          "line": "79",
+          "trips": 2650,
+          "avgDelay": 46
+        },
+        {
+          "line": "11",
+          "trips": 1930,
+          "avgDelay": 66
+        },
+        {
+          "line": "12",
+          "trips": 1361,
+          "avgDelay": 19
+        },
+        {
+          "line": "751",
+          "trips": 333,
+          "avgDelay": 9
+        }
+      ]
+    },
+    {
+      "name": "Kreis 2",
+      "totalTrips": 102652,
+      "avgDelay": 43,
+      "onTimePercent": 67.9,
+      "distribution": {
+        "early": 2171,
+        "onTime": 69727,
+        "late1to3": 24793,
+        "late3to5": 4411,
+        "lateOver5": 1550
+      },
+      "topLines": [
+        {
+          "line": "70",
+          "trips": 18674,
+          "avgDelay": 52
+        },
+        {
+          "line": "7",
+          "trips": 16337,
+          "avgDelay": 32
+        },
+        {
+          "line": "72",
+          "trips": 14561,
+          "avgDelay": 31
+        },
+        {
+          "line": "66",
+          "trips": 8468,
+          "avgDelay": 73
+        },
+        {
+          "line": "13",
+          "trips": 8062,
+          "avgDelay": 15
+        },
+        {
+          "line": "185",
+          "trips": 7735,
+          "avgDelay": 50
+        },
+        {
+          "line": "5",
+          "trips": 6216,
+          "avgDelay": 22
+        },
+        {
+          "line": "161",
+          "trips": 4914,
+          "avgDelay": 82
+        },
+        {
+          "line": "165",
+          "trips": 4893,
+          "avgDelay": 94
+        },
+        {
+          "line": "8",
+          "trips": 4172,
+          "avgDelay": 34
+        }
+      ]
+    },
+    {
+      "name": "Kreis 3",
+      "totalTrips": 108576,
+      "avgDelay": 46,
+      "onTimePercent": 67.8,
+      "distribution": {
+        "early": 2585,
+        "onTime": 73617,
+        "late1to3": 24164,
+        "late3to5": 5482,
+        "lateOver5": 2728
+      },
+      "topLines": [
+        {
+          "line": "89",
+          "trips": 16940,
+          "avgDelay": 62
+        },
+        {
+          "line": "72",
+          "trips": 14650,
+          "avgDelay": 31
+        },
+        {
+          "line": "32",
+          "trips": 12635,
+          "avgDelay": 89
+        },
+        {
+          "line": "14",
+          "trips": 11162,
+          "avgDelay": 30
+        },
+        {
+          "line": "13",
+          "trips": 10738,
+          "avgDelay": 29
+        },
+        {
+          "line": "9",
+          "trips": 9481,
+          "avgDelay": 21
+        },
+        {
+          "line": "67",
+          "trips": 6404,
+          "avgDelay": 36
+        },
+        {
+          "line": "76",
+          "trips": 6288,
+          "avgDelay": 46
+        },
+        {
+          "line": "33",
+          "trips": 4855,
+          "avgDelay": 88
+        },
+        {
+          "line": "5",
+          "trips": 4757,
+          "avgDelay": 27
+        }
+      ]
+    },
+    {
+      "name": "Kreis 4",
+      "totalTrips": 87586,
+      "avgDelay": 58,
+      "onTimePercent": 61.2,
+      "distribution": {
+        "early": 3239,
+        "onTime": 53634,
+        "late1to3": 21597,
+        "late3to5": 5323,
+        "lateOver5": 3793
+      },
+      "topLines": [
+        {
+          "line": "31",
+          "trips": 16807,
+          "avgDelay": 134
+        },
+        {
+          "line": "2",
+          "trips": 13648,
+          "avgDelay": 28
+        },
+        {
+          "line": "3",
+          "trips": 12030,
+          "avgDelay": 22
+        },
+        {
+          "line": "8",
+          "trips": 11356,
+          "avgDelay": 35
+        },
+        {
+          "line": "32",
+          "trips": 7878,
+          "avgDelay": 104
+        },
+        {
+          "line": "14",
+          "trips": 6368,
+          "avgDelay": 22
+        },
+        {
+          "line": "72",
+          "trips": 4928,
+          "avgDelay": 38
+        },
+        {
+          "line": "33",
+          "trips": 4153,
+          "avgDelay": 73
+        },
+        {
+          "line": "9",
+          "trips": 4032,
+          "avgDelay": 19
+        },
+        {
+          "line": "83",
+          "trips": 2062,
+          "avgDelay": 76
+        }
+      ]
+    },
+    {
+      "name": "Kreis 5",
+      "totalTrips": 79697,
+      "avgDelay": 32,
+      "onTimePercent": 71.8,
+      "distribution": {
+        "early": 3265,
+        "onTime": 57195,
+        "late1to3": 14367,
+        "late3to5": 2869,
+        "lateOver5": 2001
+      },
+      "topLines": [
+        {
+          "line": "13",
+          "trips": 20775,
+          "avgDelay": 23
+        },
+        {
+          "line": "17",
+          "trips": 16766,
+          "avgDelay": 8
+        },
+        {
+          "line": "4",
+          "trips": 16589,
+          "avgDelay": 34
+        },
+        {
+          "line": "8",
+          "trips": 9544,
+          "avgDelay": 34
+        },
+        {
+          "line": "72",
+          "trips": 3838,
+          "avgDelay": 43
+        },
+        {
+          "line": "32",
+          "trips": 3792,
+          "avgDelay": 110
+        },
+        {
+          "line": "33",
+          "trips": 3770,
+          "avgDelay": 82
+        },
+        {
+          "line": "6",
+          "trips": 2366,
+          "avgDelay": 8
+        },
+        {
+          "line": "83",
+          "trips": 1909,
+          "avgDelay": 80
+        },
+        {
+          "line": "46",
+          "trips": 314,
+          "avgDelay": 50
+        }
+      ]
+    },
+    {
+      "name": "Kreis 6",
+      "totalTrips": 109122,
+      "avgDelay": 39,
+      "onTimePercent": 71.1,
+      "distribution": {
+        "early": 2558,
+        "onTime": 77638,
+        "late1to3": 21967,
+        "late3to5": 4632,
+        "lateOver5": 2327
+      },
+      "topLines": [
+        {
+          "line": "11",
+          "trips": 15095,
+          "avgDelay": 35
+        },
+        {
+          "line": "10",
+          "trips": 14644,
+          "avgDelay": 19
+        },
+        {
+          "line": "14",
+          "trips": 12827,
+          "avgDelay": 26
+        },
+        {
+          "line": "9",
+          "trips": 12595,
+          "avgDelay": 16
+        },
+        {
+          "line": "7",
+          "trips": 12558,
+          "avgDelay": 21
+        },
+        {
+          "line": "15",
+          "trips": 9514,
+          "avgDelay": 21
+        },
+        {
+          "line": "32",
+          "trips": 9173,
+          "avgDelay": 108
+        },
+        {
+          "line": "33",
+          "trips": 7548,
+          "avgDelay": 103
+        },
+        {
+          "line": "46",
+          "trips": 3502,
+          "avgDelay": 39
+        },
+        {
+          "line": "72",
+          "trips": 2869,
+          "avgDelay": 64
+        }
+      ]
+    },
+    {
+      "name": "Kreis 7",
+      "totalTrips": 99161,
+      "avgDelay": 76,
+      "onTimePercent": 58.7,
+      "distribution": {
+        "early": 1500,
+        "onTime": 58232,
+        "late1to3": 25908,
+        "late3to5": 8125,
+        "lateOver5": 5396
+      },
+      "topLines": [
+        {
+          "line": "31",
+          "trips": 25193,
+          "avgDelay": 131
+        },
+        {
+          "line": "33",
+          "trips": 17954,
+          "avgDelay": 102
+        },
+        {
+          "line": "6",
+          "trips": 11250,
+          "avgDelay": 8
+        },
+        {
+          "line": "11",
+          "trips": 8551,
+          "avgDelay": 41
+        },
+        {
+          "line": "8",
+          "trips": 7743,
+          "avgDelay": 50
+        },
+        {
+          "line": "3",
+          "trips": 7257,
+          "avgDelay": 27
+        },
+        {
+          "line": "5",
+          "trips": 4882,
+          "avgDelay": 11
+        },
+        {
+          "line": "701",
+          "trips": 3915,
+          "avgDelay": 74
+        },
+        {
+          "line": "704",
+          "trips": 3326,
+          "avgDelay": 79
+        },
+        {
+          "line": "91",
+          "trips": 2771,
+          "avgDelay": 120
+        }
+      ]
+    },
+    {
+      "name": "Kreis 8",
+      "totalTrips": 50781,
+      "avgDelay": 62,
+      "onTimePercent": 62,
+      "distribution": {
+        "early": 745,
+        "onTime": 31490,
+        "late1to3": 13623,
+        "late3to5": 3060,
+        "lateOver5": 1863
+      },
+      "topLines": [
+        {
+          "line": "33",
+          "trips": 9436,
+          "avgDelay": 107
+        },
+        {
+          "line": "2",
+          "trips": 9316,
+          "avgDelay": 35
+        },
+        {
+          "line": "4",
+          "trips": 8278,
+          "avgDelay": 43
+        },
+        {
+          "line": "77",
+          "trips": 8161,
+          "avgDelay": 55
+        },
+        {
+          "line": "11",
+          "trips": 7651,
+          "avgDelay": 54
+        },
+        {
+          "line": "912",
+          "trips": 2430,
+          "avgDelay": 58
+        },
+        {
+          "line": "916",
+          "trips": 2294,
+          "avgDelay": 69
+        },
+        {
+          "line": "31",
+          "trips": 1942,
+          "avgDelay": 129
+        },
+        {
+          "line": "8",
+          "trips": 988,
+          "avgDelay": 48
+        },
+        {
+          "line": "910",
+          "trips": 285,
+          "avgDelay": 64
+        }
+      ]
+    },
+    {
+      "name": "Kreis 9",
+      "totalTrips": 131087,
+      "avgDelay": 47,
+      "onTimePercent": 68.3,
+      "distribution": {
+        "early": 2886,
+        "onTime": 89584,
+        "late1to3": 28836,
+        "late3to5": 5831,
+        "lateOver5": 3950
+      },
+      "topLines": [
+        {
+          "line": "80",
+          "trips": 20279,
+          "avgDelay": 44
+        },
+        {
+          "line": "2",
+          "trips": 13843,
+          "avgDelay": 26
+        },
+        {
+          "line": "67",
+          "trips": 13566,
+          "avgDelay": 40
+        },
+        {
+          "line": "31",
+          "trips": 11701,
+          "avgDelay": 120
+        },
+        {
+          "line": "89",
+          "trips": 11104,
+          "avgDelay": 46
+        },
+        {
+          "line": "78",
+          "trips": 10726,
+          "avgDelay": 38
+        },
+        {
+          "line": "17",
+          "trips": 10269,
+          "avgDelay": 21
+        },
+        {
+          "line": "35",
+          "trips": 8639,
+          "avgDelay": 19
+        },
+        {
+          "line": "33",
+          "trips": 7648,
+          "avgDelay": 71
+        },
+        {
+          "line": "83",
+          "trips": 5678,
+          "avgDelay": 74
+        }
+      ]
+    }
+  ]
+}

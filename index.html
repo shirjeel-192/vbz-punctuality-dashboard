@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VBZ Punctuality Dashboard | Zürich Public Transport</title>
+    <meta name="description" content="Interactive visualization of VBZ public transport punctuality across Zürich's districts - February vs July 2023">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin="">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">🚃</span>
+                <div class="logo-text">
+                    <h1>VBZ Punctuality Dashboard</h1>
+                    <p class="subtitle">Zürich Public Transport Analysis</p>
+                </div>
+            </div>
+            <div class="month-toggle">
+                <button class="toggle-btn active" data-month="feb">Feb 2023</button>
+                <button class="toggle-btn" data-month="july">July 2023</button>
+                <button class="toggle-btn" data-month="compare">Compare</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Stats Overview -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-info">
+                    <span class="stat-value" id="stat-ontime">--</span>
+                    <span class="stat-label">On-Time Rate</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⏱️</div>
+                <div class="stat-info">
+                    <span class="stat-value" id="stat-avgdelay">--</span>
+                    <span class="stat-label">Avg. Delay</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-info">
+                    <span class="stat-value" id="stat-trips">--</span>
+                    <span class="stat-label">Total Trips</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-info">
+                    <span class="stat-value" id="stat-bestkreis">--</span>
+                    <span class="stat-label">Best District</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map and Details -->
+        <section class="map-section">
+            <div class="map-container">
+                <div id="map"></div>
+                <div class="map-legend">
+                    <h4>On-Time Performance</h4>
+                    <div class="legend-scale">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #22c55e;"></span>
+                            <span>&gt;85%</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #84cc16;"></span>
+                            <span>75-85%</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #eab308;"></span>
+                            <span>65-75%</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #f97316;"></span>
+                            <span>55-65%</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #ef4444;"></span>
+                            <span>&lt;55%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="details-panel" id="details-panel">
+                <div class="details-header">
+                    <h3>Select a District</h3>
+                    <p>Click on a Stadtkreis to see detailed statistics</p>
+                </div>
+                <div class="details-content" id="details-content" style="display: none;">
+                    <h3 id="detail-name">Kreis 1</h3>
+                    <div class="detail-stats">
+                        <div class="detail-stat">
+                            <span class="detail-value" id="detail-ontime">--</span>
+                            <span class="detail-label">On-Time</span>
+                        </div>
+                        <div class="detail-stat">
+                            <span class="detail-value" id="detail-delay">--</span>
+                            <span class="detail-label">Avg Delay</span>
+                        </div>
+                        <div class="detail-stat">
+                            <span class="detail-value" id="detail-trips">--</span>
+                            <span class="detail-label">Trips</span>
+                        </div>
+                    </div>
+                    <div class="detail-chart">
+                        <h4>Delay Distribution</h4>
+                        <canvas id="detail-chart"></canvas>
+                    </div>
+                    <div class="detail-lines">
+                        <h4>Top Lines</h4>
+                        <ul id="detail-lines-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+            <div class="chart-card">
+                <h3>On-Time Performance by District</h3>
+                <canvas id="chart-districts"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>Delay Distribution</h3>
+                <canvas id="chart-distribution"></canvas>
+            </div>
+        </section>
+
+        <!-- Comparison Section (hidden by default) -->
+        <section class="comparison-section" id="comparison-section" style="display: none;">
+            <h2>February vs July Comparison</h2>
+            <div class="comparison-grid">
+                <div class="chart-card full-width">
+                    <h3>On-Time Rate Comparison</h3>
+                    <canvas id="chart-comparison"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Data source: <a href="https://data.stadt-zuerich.ch/dataset/vbz_fahrzeiten_ogd_2023" target="_blank">Stadt Zürich Open Data</a></p>
+            <p>Created for AOSD Hackathon • CC0 License</p>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="spinner"></div>
+        <p>Loading VBZ data...</p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="charts.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
