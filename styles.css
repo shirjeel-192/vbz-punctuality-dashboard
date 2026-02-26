@@ -390,6 +390,13 @@ a:hover {
 
 .detail-chart {
     margin-bottom: var(--space-lg);
+    position: relative;
+    max-height: 250px;
+    overflow: hidden;
+}
+
+.detail-chart canvas {
+    max-height: 200px !important;
 }
 
 .detail-chart h4,
